@@ -6,6 +6,9 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Releases are t
 
 ## [Unreleased]
 
+### Changed
+- `fedramp-cloud-compliance` pin moved from `f8eb2a6` to `c920054` (skill 0.4.3).
+
 ### Added
 - `aws-attack-paths` catalog gaps, checked against AWS documentation and ATT&CK on
   2026-11-20:
