@@ -27,7 +27,7 @@
         "source": "url",
         "url": "https://github.com/DustyStudy/fedramp-cloud-compliance-skill.git",
         "ref": "main",
-        "sha": "c920054ae08916b94f2ae91f423a39f1503224ee"
+        "sha": "146af45a2ffe4f9f63837bf565b0aef90976bd11"
       },
       "description": "FedRAMP 2026 (20x and Rev5) compliance for AWS, Azure and Google Cloud: control and KSI mapping, Terraform review, documentation.",
       "author": {
