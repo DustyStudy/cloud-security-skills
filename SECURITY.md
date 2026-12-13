@@ -13,6 +13,8 @@ This repo holds Agent Skills (Markdown and manifests), not a running service.
 
 ## Reporting a vulnerability
 
+Report privately here: https://github.com/DustyStudy/cloud-security-skills/security/advisories/new
+
 Please **do not open a public GitHub issue** for a security finding. Use GitHub's
 private reporting instead: **Security** tab → **Report a vulnerability**. Include the
 file and line, what it says versus what it should say, and a primary source (AWS
