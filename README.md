@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/DustyStudy/cloud-security-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/DustyStudy/cloud-security-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/DustyStudy/cloud-security-skills/badge)](https://scorecard.dev/viewer/?uri=github.com/DustyStudy/cloud-security-skills)
 
 A Claude Code plugin marketplace of [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
 for AWS cloud security and FedRAMP work.
