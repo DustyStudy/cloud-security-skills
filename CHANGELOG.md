@@ -1,15 +1,19 @@
 # Changelog
 
 All notable changes to this repo are documented here. Format loosely
-follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Releases are tagged
-`vX.Y.Z`.
+follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Releases will be
+tagged `vX.Y.Z`; none is tagged yet.
 
 ## [Unreleased]
 
 ### Changed
-- `fedramp-cloud-compliance` pin moved from `f8eb2a6` to `146af45` (skill v0.5.0).
+- `fedramp-cloud-compliance` is pinned to a commit (now `146af45`, skill v0.5.0).
+- Dev dependencies are installed from a hash-pinned `requirements-dev.txt`.
 
 ### Added
+- Structure tests fail on hidden content (Unicode format characters, tag characters and
+  HTML comments) under `plugins/` and in `marketplace.json`.
+- OpenSSF Scorecard workflow and README badge.
 - `aws-attack-paths` catalog gaps, checked against AWS documentation and ATT&CK on
   2026-11-20:
   - Leaked keys and extra credentials (entries 1-2): GuardDuty Tor, `Recon:IAMUser/*` and
@@ -60,6 +64,8 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Releases are t
 - `aws-attack-paths` ground rules: RCP exemptions.
 
 ## [0.1.0] - 2026-10-28
+
+This is the version in `plugin.json`; it is not a tagged release.
 
 ### Added
 - Plugin marketplace `cloud-security-skills` with two plugins: `aws-attack-paths` (new)
