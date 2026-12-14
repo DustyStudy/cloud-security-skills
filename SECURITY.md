@@ -27,4 +27,4 @@ within a few days, and a fix prioritized ahead of new content once confirmed.
 
 ## Supported scope
 
-Only the latest release and `main` are supported.
+`main` is supported. There are no releases yet.
