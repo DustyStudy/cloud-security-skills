@@ -11,6 +11,11 @@ tagged `vX.Y.Z`; none is tagged yet.
 - Dev dependencies are installed from a hash-pinned `requirements-dev.txt`.
 
 ### Added
+- `scripts/check.sh`, the checks that define done (ruff, then pytest); CI's
+  `Validate skills` job now runs it.
+- A Claude Code Stop hook that runs `scripts/check.sh` in cloud sessions, and deny rules
+  that stop Claude from editing the hook, its settings or `check.sh`.
+- `.github/CODEOWNERS` for the risky paths and `REVIEW.md` for Claude Code Review.
 - Structure tests fail on hidden content (Unicode format characters, tag characters and
   HTML comments) under `plugins/` and in `marketplace.json`.
 - OpenSSF Scorecard workflow and README badge.
