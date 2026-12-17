@@ -31,8 +31,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/dev"
           "$RUNNER_TEMP/dev/bin/pip" install --quiet --require-hashes --only-binary=:all: -r requirements-dev.txt
 
-      - name: Lint (ruff)
-        run: '"$RUNNER_TEMP/dev/bin/ruff" check .'
-
-      - name: Structure tests (manifests, frontmatter, links, catalog fields)
-        run: '"$RUNNER_TEMP/dev/bin/python" -m pytest tests -q'
+      # The same checks the Claude Stop hook runs: ruff, then the structure tests
+      # (manifests, frontmatter, links, catalog fields).
+      - name: Run scripts/check.sh
+        run: PATH="$RUNNER_TEMP/dev/bin:$PATH" bash scripts/check.sh
