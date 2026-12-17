@@ -1,0 +1,12 @@
+# Risky paths: CI, Claude settings and hooks, the checks that define done, review rules,
+# the marketplace manifest (what users install) and dependency pins. Code-owner review is
+# not required (solo repo); this file documents what to read closely. Require it once a
+# second maintainer exists.
+/.github/                       @DustyStudy
+/.claude/                       @DustyStudy
+/.claude-plugin/marketplace.json @DustyStudy
+/scripts/check.sh               @DustyStudy
+/tests/                         @DustyStudy
+/REVIEW.md                      @DustyStudy
+/requirements-dev.txt           @DustyStudy
+/ruff.toml                      @DustyStudy
