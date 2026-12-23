@@ -13,6 +13,7 @@ tagged `vX.Y.Z`; none is tagged yet.
 ### Added
 - `scripts/check.sh`, the checks that define done (ruff, then pytest); CI's
   `Validate skills` job now runs it.
+- shellcheck on every tracked shell script, in CI's `Validate skills` job.
 - A Claude Code Stop hook that runs `scripts/check.sh` in cloud sessions, and deny rules
   that stop Claude from editing the hook, its settings or `check.sh`.
 - `.github/CODEOWNERS` for the risky paths and `REVIEW.md` for Claude Code Review.

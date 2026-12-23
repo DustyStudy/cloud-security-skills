@@ -25,6 +25,10 @@ jobs:
         with:
           persist-credentials: false
 
+      # Every tracked shell script.
+      - name: shellcheck
+        run: git ls-files -z '*.sh' | xargs -0 shellcheck
+
       # Hash-pinned, including transitive deps (regen command in the requirements-dev.txt header).
       - name: Install dev tools
         run: |

@@ -50,7 +50,7 @@ The technique catalog links tested code in
 
 ```bash
 pip install --require-hashes -r requirements-dev.txt
-bash scripts/check.sh   # ruff, then the tests; what CI's `Validate skills` job runs
+bash scripts/check.sh   # ruff, then the tests; CI's `Validate skills` job runs this and shellcheck
 claude plugin validate .
 ```
 
