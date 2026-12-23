@@ -4,7 +4,7 @@
 #   pip install --require-hashes -r requirements-dev.txt
 # Prints output only for failing checks, so the hook's 60-line tail shows the failure.
 set -uo pipefail
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/.." || exit 1
 
 failures=()
 
