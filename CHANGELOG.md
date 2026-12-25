@@ -7,7 +7,8 @@ tagged `vX.Y.Z`; none is tagged yet.
 ## [Unreleased]
 
 ### Changed
-- `fedramp-cloud-compliance` is pinned to a commit (now `146af45`, skill v0.5.0).
+- `fedramp-cloud-compliance` is pinned to a commit (now `40f6dde`, skill v0.5.1,
+  which stops using a FedRAMP repo that was retired on 2026-12-24).
 - Dev dependencies are installed from a hash-pinned `requirements-dev.txt`.
 
 ### Added
