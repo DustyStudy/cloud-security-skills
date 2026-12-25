@@ -64,7 +64,3 @@ the rules for Claude Code Review, and `.github/CODEOWNERS` marks the risky paths
 ## License
 
 [MIT](./LICENSE)
-
-## Pull requests to this repo
-
-[pr-risk-gate](https://github.com/DustyStudy/pr-risk-gate) rates each PR's diff and posts the `pr-risk-gate` check. A person merges.
