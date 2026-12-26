@@ -40,7 +40,7 @@ def test_remote_plugins_point_at_github_repos():
         # only promise the sha is checked out when ref is set too.
         assert entry["source"].get("ref"), entry["name"]
         assert re.fullmatch(r"[0-9a-f]{40}", entry["source"].get("sha", "")), entry["name"]
-        # Its repo has no plugin.json, so the marketplace entry must define the plugin.
+        # Lets the entry define the plugin when the pinned commit has no plugin.json (skill v0.5.1 and older).
         assert entry["strict"] is False
 
 
