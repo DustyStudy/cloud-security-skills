@@ -10,6 +10,7 @@ tagged `vX.Y.Z`; none is tagged yet.
 - `fedramp-cloud-compliance` is pinned to a commit (now `40f6dde`, skill v0.5.1,
   which stops using a FedRAMP repo that was retired on 2026-12-24).
 - Dev dependencies are installed from a hash-pinned `requirements-dev.txt`.
+- README rewritten with a worked example; the development notes moved to `CONTRIBUTING.md`.
 
 ### Added
 - `scripts/check.sh`, the checks that define done (ruff, then pytest); CI's
