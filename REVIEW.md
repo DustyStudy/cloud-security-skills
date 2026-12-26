@@ -21,7 +21,7 @@ the text claims, or put unreviewed content in front of the agent:
 - An ARN with a hardcoded `arn:aws:` partition, or GovCloud support claimed without a
   source.
 - Skill text that writes exploit code, or says something "is compliant" or "is
-  secure" (see "How the skills behave" in `README.md`).
+  secure" (see "Good to know" in `README.md`).
 - Hidden or instruction-like content under `plugins/` or in `marketplace.json`: invisible
   Unicode, HTML comments, or text addressed to an assistant.
 - A remote plugin in `marketplace.json` without a 40-hex `sha` pin, or a pin bumped
