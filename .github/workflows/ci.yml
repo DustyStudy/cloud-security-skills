@@ -34,7 +34,7 @@ jobs:
       - name: shellcheck
         run: git ls-files -z '*.sh' | xargs -0 shellcheck
 
-      # Hash-pinned, including transitive deps (regen command in the requirements-dev.txt header).
+      # Hash-pinned, including transitive deps (regen command in requirements-dev.in).
       - name: Install dev tools
         run: |
           python3 -m venv "$RUNNER_TEMP/dev"
