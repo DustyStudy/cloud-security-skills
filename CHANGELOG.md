@@ -8,7 +8,8 @@ tagged `vX.Y.Z`; none is tagged yet.
 
 ### Changed
 - `fedramp-cloud-compliance` is pinned to a commit (now `f2eb3f2`, skill v0.7.0).
-- Dev dependencies are installed from a hash-pinned `requirements-dev.txt`.
+- Dev dependencies are installed from a hash-pinned `requirements-dev.txt`, compiled from
+  `requirements-dev.in`.
 - README rewritten with a worked example; the development notes moved to `CONTRIBUTING.md`.
 
 ### Added

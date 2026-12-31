@@ -8,5 +8,6 @@
 /scripts/check.sh               @DustyStudy
 /tests/                         @DustyStudy
 /REVIEW.md                      @DustyStudy
+/requirements-dev.in            @DustyStudy
 /requirements-dev.txt           @DustyStudy
 /ruff.toml                      @DustyStudy
